@@ -1,0 +1,57 @@
+{
+  "name": "boolean_07_two_rows",
+  "concept": "boolean-logic",
+  "start_position": [
+    0,
+    1
+  ],
+  "columns": 8,
+  "rows": 6,
+  "objects": [
+    {
+      "kind": "leaf",
+      "position": [
+        2,
+        1
+      ]
+    },
+    {
+      "kind": "leaf",
+      "position": [
+        5,
+        1
+      ]
+    },
+    {
+      "kind": "leaf",
+      "position": [
+        2,
+        4
+      ]
+    },
+    {
+      "kind": "leaf",
+      "position": [
+        5,
+        4
+      ]
+    }
+  ],
+  "target": {
+    "robot_position": [
+      7,
+      4
+    ],
+    "robot_direction": 90,
+    "robot_steps": 13,
+    "objects": []
+  },
+  "robot_abilities": [
+    "step",
+    "turn_left",
+    "turn_right",
+    "position",
+    "on_leaf",
+    "remove_leaf"
+  ]
+}

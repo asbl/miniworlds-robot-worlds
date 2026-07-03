@@ -1,0 +1,43 @@
+{
+  "name": "boolean_09_skip_middle",
+  "concept": "boolean-logic",
+  "start_position": [
+    0,
+    2
+  ],
+  "columns": 9,
+  "rows": 5,
+  "objects": [
+    {
+      "kind": "leaf",
+      "position": [
+        2,
+        2
+      ]
+    },
+    {
+      "kind": "leaf",
+      "position": [
+        6,
+        2
+      ]
+    }
+  ],
+  "target": {
+    "robot_position": [
+      8,
+      2
+    ],
+    "robot_direction": 90,
+    "robot_steps": 8,
+    "objects": []
+  },
+  "robot_abilities": [
+    "step",
+    "turn_left",
+    "turn_right",
+    "position",
+    "on_leaf",
+    "remove_leaf"
+  ]
+}

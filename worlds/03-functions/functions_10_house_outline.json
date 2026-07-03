@@ -1,0 +1,24 @@
+{
+  "name": "functions_10_house_outline",
+  "concept": "functions",
+  "start_position": [
+    2,
+    5
+  ],
+  "columns": 9,
+  "rows": 7,
+  "objects": [],
+  "target": {
+    "robot_position": [
+      6,
+      5
+    ],
+    "robot_direction": -90,
+    "robot_steps": 12
+  },
+  "robot_abilities": [
+    "step",
+    "turn_left",
+    "turn_right"
+  ]
+}

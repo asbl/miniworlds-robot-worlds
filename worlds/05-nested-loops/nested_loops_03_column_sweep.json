@@ -1,0 +1,24 @@
+{
+  "name": "nested_loops_03_column_sweep",
+  "concept": "nested-loops",
+  "start_position": [
+    1,
+    1
+  ],
+  "columns": 5,
+  "rows": 8,
+  "objects": [],
+  "target": {
+    "robot_position": [
+      3,
+      6
+    ],
+    "robot_direction": 0,
+    "robot_steps": 17
+  },
+  "robot_abilities": [
+    "step",
+    "turn_left",
+    "turn_right"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "loops_01_four_steps",
+  "concept": "loops",
+  "start_position": [
+    1,
+    1
+  ],
+  "columns": 7,
+  "rows": 3,
+  "objects": [],
+  "target": {
+    "robot_position": [
+      5,
+      1
+    ],
+    "robot_direction": 90,
+    "robot_steps": 4
+  },
+  "robot_abilities": [
+    "step",
+    "turn_left",
+    "turn_right"
+  ]
+}

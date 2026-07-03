@@ -1,0 +1,24 @@
+{
+  "name": "functions_02_step_turn_step",
+  "concept": "functions",
+  "start_position": [
+    1,
+    4
+  ],
+  "columns": 6,
+  "rows": 6,
+  "objects": [],
+  "target": {
+    "robot_position": [
+      4,
+      1
+    ],
+    "robot_direction": 0,
+    "robot_steps": 6
+  },
+  "robot_abilities": [
+    "step",
+    "turn_left",
+    "turn_right"
+  ]
+}

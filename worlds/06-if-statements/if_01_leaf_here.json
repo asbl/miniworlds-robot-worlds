@@ -1,0 +1,35 @@
+{
+  "name": "if_01_leaf_here",
+  "concept": "if-statements",
+  "start_position": [
+    1,
+    1
+  ],
+  "columns": 5,
+  "rows": 3,
+  "objects": [
+    {
+      "kind": "leaf",
+      "position": [
+        1,
+        1
+      ]
+    }
+  ],
+  "target": {
+    "robot_position": [
+      1,
+      1
+    ],
+    "robot_direction": 90,
+    "robot_steps": 0,
+    "objects": []
+  },
+  "robot_abilities": [
+    "step",
+    "turn_left",
+    "turn_right",
+    "on_leaf",
+    "remove_leaf"
+  ]
+}

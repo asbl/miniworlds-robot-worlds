@@ -1,0 +1,92 @@
+{
+  "name": "boolean_10_grid_filter",
+  "concept": "boolean-logic",
+  "start_position": [
+    0,
+    1
+  ],
+  "columns": 9,
+  "rows": 7,
+  "objects": [
+    {
+      "kind": "leaf",
+      "position": [
+        2,
+        1
+      ]
+    },
+    {
+      "kind": "leaf",
+      "position": [
+        4,
+        1
+      ]
+    },
+    {
+      "kind": "leaf",
+      "position": [
+        6,
+        1
+      ]
+    },
+    {
+      "kind": "leaf",
+      "position": [
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "leaf",
+      "position": [
+        4,
+        3
+      ]
+    },
+    {
+      "kind": "leaf",
+      "position": [
+        6,
+        3
+      ]
+    },
+    {
+      "kind": "leaf",
+      "position": [
+        2,
+        5
+      ]
+    },
+    {
+      "kind": "leaf",
+      "position": [
+        4,
+        5
+      ]
+    },
+    {
+      "kind": "leaf",
+      "position": [
+        6,
+        5
+      ]
+    }
+  ],
+  "target": {
+    "robot_position": [
+      8,
+      5
+    ],
+    "robot_direction": 90,
+    "robot_steps": 20,
+    "objects": []
+  },
+  "robot_abilities": [
+    "step",
+    "turn_left",
+    "turn_right",
+    "position",
+    "on_leaf",
+    "remove_leaf"
+  ]
+}

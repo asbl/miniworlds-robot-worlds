@@ -1,0 +1,50 @@
+{
+  "name": "while_05_until_last_leaf",
+  "concept": "while-loops",
+  "start_position": [
+    0,
+    1
+  ],
+  "columns": 10,
+  "rows": 3,
+  "objects": [
+    {
+      "kind": "leaf",
+      "position": [
+        2,
+        1
+      ]
+    },
+    {
+      "kind": "leaf",
+      "position": [
+        5,
+        1
+      ]
+    },
+    {
+      "kind": "leaf",
+      "position": [
+        8,
+        1
+      ]
+    }
+  ],
+  "target": {
+    "robot_position": [
+      9,
+      1
+    ],
+    "robot_direction": 90,
+    "robot_steps": 9,
+    "objects": []
+  },
+  "robot_abilities": [
+    "step",
+    "turn_left",
+    "turn_right",
+    "position",
+    "on_leaf",
+    "remove_leaf"
+  ]
+}

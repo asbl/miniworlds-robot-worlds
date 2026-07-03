@@ -1,0 +1,42 @@
+{
+  "name": "if_02_leaf_or_empty",
+  "concept": "if-statements",
+  "start_position": [
+    1,
+    1
+  ],
+  "columns": 6,
+  "rows": 3,
+  "objects": [
+    {
+      "kind": "leaf",
+      "position": [
+        2,
+        1
+      ]
+    },
+    {
+      "kind": "leaf",
+      "position": [
+        4,
+        1
+      ]
+    }
+  ],
+  "target": {
+    "robot_position": [
+      4,
+      1
+    ],
+    "robot_direction": 90,
+    "robot_steps": 3,
+    "objects": []
+  },
+  "robot_abilities": [
+    "step",
+    "turn_left",
+    "turn_right",
+    "on_leaf",
+    "remove_leaf"
+  ]
+}

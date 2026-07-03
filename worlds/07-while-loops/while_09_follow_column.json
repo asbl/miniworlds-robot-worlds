@@ -1,0 +1,50 @@
+{
+  "name": "while_09_follow_column",
+  "concept": "while-loops",
+  "start_position": [
+    3,
+    7
+  ],
+  "columns": 7,
+  "rows": 9,
+  "objects": [
+    {
+      "kind": "leaf",
+      "position": [
+        3,
+        5
+      ]
+    },
+    {
+      "kind": "leaf",
+      "position": [
+        3,
+        3
+      ]
+    },
+    {
+      "kind": "leaf",
+      "position": [
+        3,
+        1
+      ]
+    }
+  ],
+  "target": {
+    "robot_position": [
+      3,
+      1
+    ],
+    "robot_direction": 0,
+    "robot_steps": 6,
+    "objects": []
+  },
+  "robot_abilities": [
+    "step",
+    "turn_left",
+    "turn_right",
+    "position",
+    "on_leaf",
+    "remove_leaf"
+  ]
+}

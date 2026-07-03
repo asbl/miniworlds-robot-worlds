@@ -1,0 +1,24 @@
+{
+  "name": "sequence_02_turn_corner",
+  "concept": "sequences",
+  "start_position": [
+    1,
+    1
+  ],
+  "columns": 6,
+  "rows": 5,
+  "objects": [],
+  "target": {
+    "robot_position": [
+      4,
+      3
+    ],
+    "robot_direction": 0,
+    "robot_steps": 5
+  },
+  "robot_abilities": [
+    "step",
+    "turn_left",
+    "turn_right"
+  ]
+}

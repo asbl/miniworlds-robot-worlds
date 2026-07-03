@@ -1,0 +1,24 @@
+{
+  "name": "sequence_08_long_then_up",
+  "concept": "sequences",
+  "start_position": [
+    0,
+    4
+  ],
+  "columns": 9,
+  "rows": 5,
+  "objects": [],
+  "target": {
+    "robot_position": [
+      7,
+      1
+    ],
+    "robot_direction": 0,
+    "robot_steps": 10
+  },
+  "robot_abilities": [
+    "step",
+    "turn_left",
+    "turn_right"
+  ]
+}

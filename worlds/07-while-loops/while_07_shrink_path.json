@@ -1,0 +1,25 @@
+{
+  "name": "while_07_shrink_path",
+  "concept": "while-loops",
+  "start_position": [
+    1,
+    1
+  ],
+  "columns": 9,
+  "rows": 9,
+  "objects": [],
+  "target": {
+    "robot_position": [
+      4,
+      4
+    ],
+    "robot_direction": 90,
+    "robot_steps": 18
+  },
+  "robot_abilities": [
+    "step",
+    "turn_left",
+    "turn_right",
+    "position"
+  ]
+}

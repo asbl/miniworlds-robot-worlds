@@ -1,0 +1,43 @@
+{
+  "name": "boolean_02_leaf_or_position",
+  "concept": "boolean-logic",
+  "start_position": [
+    0,
+    1
+  ],
+  "columns": 9,
+  "rows": 3,
+  "objects": [
+    {
+      "kind": "leaf",
+      "position": [
+        2,
+        1
+      ]
+    },
+    {
+      "kind": "leaf",
+      "position": [
+        7,
+        1
+      ]
+    }
+  ],
+  "target": {
+    "robot_position": [
+      8,
+      1
+    ],
+    "robot_direction": 90,
+    "robot_steps": 8,
+    "objects": []
+  },
+  "robot_abilities": [
+    "step",
+    "turn_left",
+    "turn_right",
+    "position",
+    "on_leaf",
+    "remove_leaf"
+  ]
+}

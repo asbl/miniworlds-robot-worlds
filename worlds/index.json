@@ -1,0 +1,37 @@
+{
+  "concepts": [
+    {
+      "name": "01-sequences",
+      "count": 10
+    },
+    {
+      "name": "02-variables",
+      "count": 10
+    },
+    {
+      "name": "03-functions",
+      "count": 10
+    },
+    {
+      "name": "04-loops",
+      "count": 10
+    },
+    {
+      "name": "05-nested-loops",
+      "count": 10
+    },
+    {
+      "name": "06-if-statements",
+      "count": 10
+    },
+    {
+      "name": "07-while-loops",
+      "count": 10
+    },
+    {
+      "name": "08-boolean-logic",
+      "count": 10
+    }
+  ],
+  "total_worlds": 80
+}

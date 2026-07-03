@@ -1,0 +1,25 @@
+{
+  "name": "while_01_until_x",
+  "concept": "while-loops",
+  "start_position": [
+    0,
+    1
+  ],
+  "columns": 8,
+  "rows": 3,
+  "objects": [],
+  "target": {
+    "robot_position": [
+      6,
+      1
+    ],
+    "robot_direction": 90,
+    "robot_steps": 6
+  },
+  "robot_abilities": [
+    "step",
+    "turn_left",
+    "turn_right",
+    "position"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "functions_08_three_sides",
+  "concept": "functions",
+  "start_position": [
+    1,
+    1
+  ],
+  "columns": 8,
+  "rows": 8,
+  "objects": [],
+  "target": {
+    "robot_position": [
+      1,
+      6
+    ],
+    "robot_direction": -90,
+    "robot_steps": 15
+  },
+  "robot_abilities": [
+    "step",
+    "turn_left",
+    "turn_right"
+  ]
+}

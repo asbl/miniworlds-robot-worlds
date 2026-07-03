@@ -1,0 +1,57 @@
+{
+  "name": "boolean_05_range_check",
+  "concept": "boolean-logic",
+  "start_position": [
+    0,
+    2
+  ],
+  "columns": 10,
+  "rows": 4,
+  "objects": [
+    {
+      "kind": "leaf",
+      "position": [
+        3,
+        2
+      ]
+    },
+    {
+      "kind": "leaf",
+      "position": [
+        4,
+        2
+      ]
+    },
+    {
+      "kind": "leaf",
+      "position": [
+        5,
+        2
+      ]
+    },
+    {
+      "kind": "leaf",
+      "position": [
+        6,
+        2
+      ]
+    }
+  ],
+  "target": {
+    "robot_position": [
+      9,
+      2
+    ],
+    "robot_direction": 90,
+    "robot_steps": 9,
+    "objects": []
+  },
+  "robot_abilities": [
+    "step",
+    "turn_left",
+    "turn_right",
+    "position",
+    "on_leaf",
+    "remove_leaf"
+  ]
+}

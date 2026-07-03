@@ -1,0 +1,49 @@
+{
+  "name": "if_10_final_check",
+  "concept": "if-statements",
+  "start_position": [
+    1,
+    3
+  ],
+  "columns": 10,
+  "rows": 5,
+  "objects": [
+    {
+      "kind": "leaf",
+      "position": [
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "leaf",
+      "position": [
+        5,
+        3
+      ]
+    },
+    {
+      "kind": "leaf",
+      "position": [
+        8,
+        1
+      ]
+    }
+  ],
+  "target": {
+    "robot_position": [
+      8,
+      1
+    ],
+    "robot_direction": 90,
+    "robot_steps": 9,
+    "objects": []
+  },
+  "robot_abilities": [
+    "step",
+    "turn_left",
+    "turn_right",
+    "on_leaf",
+    "remove_leaf"
+  ]
+}

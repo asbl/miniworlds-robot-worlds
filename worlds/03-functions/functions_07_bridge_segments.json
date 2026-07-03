@@ -1,0 +1,32 @@
+{
+  "name": "functions_07_bridge_segments",
+  "concept": "functions",
+  "start_position": [
+    1,
+    3
+  ],
+  "columns": 10,
+  "rows": 5,
+  "objects": [
+    {
+      "kind": "tree",
+      "position": [
+        4,
+        2
+      ]
+    }
+  ],
+  "target": {
+    "robot_position": [
+      8,
+      1
+    ],
+    "robot_direction": 90,
+    "robot_steps": 9
+  },
+  "robot_abilities": [
+    "step",
+    "turn_left",
+    "turn_right"
+  ]
+}

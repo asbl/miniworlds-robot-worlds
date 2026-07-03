@@ -1,0 +1,56 @@
+{
+  "name": "if_06_collect_corners",
+  "concept": "if-statements",
+  "start_position": [
+    1,
+    1
+  ],
+  "columns": 7,
+  "rows": 7,
+  "objects": [
+    {
+      "kind": "leaf",
+      "position": [
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "leaf",
+      "position": [
+        5,
+        1
+      ]
+    },
+    {
+      "kind": "leaf",
+      "position": [
+        5,
+        5
+      ]
+    },
+    {
+      "kind": "leaf",
+      "position": [
+        1,
+        5
+      ]
+    }
+  ],
+  "target": {
+    "robot_position": [
+      1,
+      1
+    ],
+    "robot_direction": 90,
+    "robot_steps": 16,
+    "objects": []
+  },
+  "robot_abilities": [
+    "step",
+    "turn_left",
+    "turn_right",
+    "on_leaf",
+    "remove_leaf"
+  ]
+}
