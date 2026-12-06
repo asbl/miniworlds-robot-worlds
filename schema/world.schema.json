@@ -1,0 +1,186 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/asbl/miniworlds-robot-worlds/schema/world.schema.json",
+  "title": "miniworlds-robot world",
+  "description": "One robot world. The authoritative parser is miniworlds_robot.world_config_from_json(); this schema exists for editor autocomplete and is checked by validate.py.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["name"],
+  "properties": {
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "World name. Must match the file name without the .json suffix."
+    },
+    "concept": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Programming concept. Must match the folder name without its NN- prefix, for example \"loops\" for 04-loops/."
+    },
+    "columns": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 64,
+      "default": 10,
+      "description": "Grid width in tiles."
+    },
+    "rows": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 64,
+      "default": 10,
+      "description": "Grid height in tiles."
+    },
+    "tile_size": {
+      "type": "integer",
+      "minimum": 1,
+      "default": 40,
+      "description": "Tile edge length in pixels."
+    },
+    "background": {
+      "$ref": "#/$defs/color",
+      "description": "Background colour used in debug mode."
+    },
+    "debug": {
+      "type": "boolean",
+      "default": false,
+      "description": "Start in the plain block visual mode."
+    },
+    "objects": {
+      "oneOf": [
+        {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/object"
+          }
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": [],
+      "description": "Actors placed before the robot starts."
+    },
+    "target": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/target"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Win condition checked by RobotWorld.is_solved()."
+    },
+    "robot_abilities": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/ability"
+      },
+      "uniqueItems": true,
+      "default": ["step", "turn_left", "turn_right"],
+      "description": "Abilities the robot exposes in this world."
+    },
+    "start_position": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/position"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Start tile used by miniworlds_robot.load()."
+    }
+  },
+  "$defs": {
+    "position": {
+      "type": "array",
+      "prefixItems": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "integer"
+        }
+      ],
+      "items": false,
+      "minItems": 2,
+      "maxItems": 2,
+      "description": "A [column, row] tile inside the grid."
+    },
+    "color": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 255
+      },
+      "minItems": 3,
+      "maxItems": 4,
+      "description": "RGB or RGBA integers."
+    },
+    "kind": {
+      "type": "string",
+      "enum": ["leaf", "mushroom", "tree"],
+      "description": "Object type. leaf is collectable, mushroom and tree block the robot."
+    },
+    "ability": {
+      "type": "string",
+      "enum": [
+        "step",
+        "turn_left",
+        "turn_right",
+        "on_leaf",
+        "remove_leaf",
+        "can_move",
+        "position"
+      ]
+    },
+    "object": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "position"],
+      "properties": {
+        "kind": {
+          "$ref": "#/$defs/kind"
+        },
+        "position": {
+          "$ref": "#/$defs/position"
+        }
+      }
+    },
+    "target": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "robot_position": {
+          "$ref": "#/$defs/position"
+        },
+        "robot_direction": {
+          "type": "integer",
+          "description": "Required heading in degrees; 90 = right."
+        },
+        "robot_steps": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Required number of successful step() calls."
+        },
+        "objects": {
+          "oneOf": [
+            {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/object"
+              }
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Required object state; an empty list requires no objects left."
+        }
+      }
+    }
+  }
+}
